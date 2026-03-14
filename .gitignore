@@ -1,0 +1,7 @@
+# The large file of OpenAI and your trained machines stay on your computer.
+data/gpt2/
+*.safetensors
+*.pth
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store

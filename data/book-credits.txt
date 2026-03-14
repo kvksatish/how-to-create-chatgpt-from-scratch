@@ -1,0 +1,11 @@
+The file book.txt is a part of the open dataset TinyStories by Ronen Eldan and Yuanzhi Li (2023).
+
+Source: https://huggingface.co/datasets/roneneldan/TinyStories (the file TinyStories-valid.txt)
+License: Community Data License Agreement - Sharing - Version 1.0 (CDLA-Sharing-1.0)
+https://cdla.dev/sharing-1-0/
+
+The file book.txt has this same license. The MIT license of the code does not apply to it.
+
+Changes that we made: we took the first stories of the file, about 1,000,000 letters. We removed the
+marks between the stories, and we put an empty line there. We left out stories that are very short
+or that have broken signs.

@@ -1,0 +1,43 @@
+# How to create ChatGPT from scratch
+
+**by kvk Satish**
+
+ChatGPT guesses the next word, again and again. In this course you build a small machine that does the same thing. You build it from zero, you train it, and you look inside it.
+
+The course is a set of Jupyter notebooks, one for each chapter. Each chapter has stages. Each stage shows the code first, then a picture, then the result. Each line of code has a comment.
+
+The course uses simple names: a *piece* (industry name: token), an *eye* (attention head), a *floor* (transformer block). Each stage has a table with our name and the industry name.
+
+## The chapters
+
+| Chapter | What you do |
+|---|---|
+| 1 · Prepare the text data | Cut a book into pieces and make exercises from it |
+
+## What you need
+
+1. Python 3.12.
+2. The packages: `pip install -r requirements.txt`
+
+The text that the machine learns from is in this repository: `data/book.txt`. It is a book of short, simple stories from the open dataset TinyStories on Hugging Face. To use your own text, replace this file with a plain text file of 300,000 letters or more.
+
+## How to start
+
+1. Go to the folder `notebooks`.
+2. Run `jupyter lab`.
+3. Open Chapter 1.
+4. Run one cell at a time with Shift + Enter, from the top to the bottom. Do not skip a cell.
+
+## Where the parts come from
+
+We learned from these people and papers. Thank you.
+
+| Part of the course | Source |
+|---|---|
+| The order of the chapters | Sebastian Raschka, *Build a Large Language Model (From Scratch)* |
+| The stories that the machine learns from | Eldan and Li, *TinyStories*, 2023 (Hugging Face dataset `roneneldan/TinyStories`), license CDLA-Sharing-1.0 |
+| The text cutter | Sennrich and others, *byte pair encoding*, 2016; the `tiktoken` library of OpenAI |
+
+## License
+
+The code and the course text: MIT license, see the file `LICENSE`. The stories in `data/book.txt`: CDLA-Sharing-1.0, see `data/book-credits.txt`.
