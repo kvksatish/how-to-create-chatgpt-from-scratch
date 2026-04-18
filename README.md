@@ -13,6 +13,7 @@ The course uses simple names: a *piece* (industry name: token), an *eye* (attent
 | Chapter | What you do |
 |---|---|
 | 1 · Prepare the text data | Cut a book into pieces and make exercises from it |
+| 2 · Code the attention | Build the eyes that look at the other words |
 
 ## What you need
 
@@ -36,6 +37,7 @@ We learned from these people and papers. Thank you.
 |---|---|
 | The order of the chapters | Sebastian Raschka, *Build a Large Language Model (From Scratch)* |
 | The stories that the machine learns from | Eldan and Li, *TinyStories*, 2023 (Hugging Face dataset `roneneldan/TinyStories`), license CDLA-Sharing-1.0 |
+| Eyes that look at other words, and floors | Vaswani and others, *Attention Is All You Need*, 2017 |
 | The text cutter | Sennrich and others, *byte pair encoding*, 2016; the `tiktoken` library of OpenAI |
 
 ## License
