@@ -14,6 +14,7 @@ The course uses simple names: a *piece* (industry name: token), an *eye* (attent
 |---|---|
 | 1 · Prepare the text data | Cut a book into pieces and make exercises from it |
 | 2 · Code the attention | Build the eyes that look at the other words |
+| 3 · Build the GPT model | Put the floors together and let the machine write |
 
 ## What you need
 
