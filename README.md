@@ -16,6 +16,7 @@ The course uses simple names: a *piece* (industry name: token), an *eye* (attent
 | 2 · Code the attention | Build the eyes that look at the other words |
 | 3 · Build the GPT model | Put the floors together and let the machine write |
 | 4 · Train the model | Measure the mistake, correct the numbers, watch it learn |
+| 5 · Use a trained model | Load the numbers of GPT-2 and talk to the big machine |
 
 ## What you need
 
@@ -31,6 +32,13 @@ The text that the machine learns from is in this repository: `data/book.txt`. It
 3. Open Chapter 1.
 4. Run one cell at a time with Shift + Enter, from the top to the bottom. Do not skip a cell.
 
+## One more file for Chapter 5
+
+Chapter 5 loads the numbers of GPT-2 (124M) that OpenAI trained. This file is large (548 MB), so it is not in this repository.
+
+1. Download it: https://huggingface.co/openai-community/gpt2/resolve/main/model.safetensors
+2. Put it here: `data/gpt2/model.safetensors`
+
 ## Where the parts come from
 
 We learned from these people and papers. Thank you.
@@ -40,6 +48,7 @@ We learned from these people and papers. Thank you.
 | The order of the chapters | Sebastian Raschka, *Build a Large Language Model (From Scratch)* |
 | The stories that the machine learns from | Eldan and Li, *TinyStories*, 2023 (Hugging Face dataset `roneneldan/TinyStories`), license CDLA-Sharing-1.0 |
 | Eyes that look at other words, and floors | Vaswani and others, *Attention Is All You Need*, 2017 |
+| The machine of 2019 and its learned numbers | Radford and others (OpenAI), *GPT-2*, 2019 |
 | The text cutter | Sennrich and others, *byte pair encoding*, 2016; the `tiktoken` library of OpenAI |
 | The helper for the corrections | Loshchilov and Hutter, *AdamW*, 2019 |
 
