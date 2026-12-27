@@ -17,6 +17,7 @@ The course uses simple names: a *piece* (industry name: token), an *eye* (attent
 | 3 · Build the GPT model | Put the floors together and let the machine write |
 | 4 · Train the model | Measure the mistake, correct the numbers, watch it learn |
 | 5 · Use a trained model | Load the numbers of GPT-2 and talk to the big machine |
+| 6 · Train on your own text | Train on your text in a dashboard that explains each number |
 
 ## What you need
 
@@ -27,10 +28,22 @@ The text that the machine learns from is in this repository: `data/book.txt`. It
 
 ## How to start
 
+On a Mac, double-click the file `Start the course.command`. On other computers:
+
 1. Go to the folder `notebooks`.
 2. Run `jupyter lab`.
 3. Open Chapter 1.
 4. Run one cell at a time with Shift + Enter, from the top to the bottom. Do not skip a cell.
+
+The full course needs about 1 hour. The small machine has 7 million numbers. It trains on the processor in about 1 minute.
+
+## The dashboard
+
+Chapter 6 opens a dashboard in a new browser tab. There you train a new machine on the book or on your own text, without code. The dashboard measures the speed of your computer and it suggests the number of corrections. Each number on the page tells you what it means.
+
+You can also start it directly: `python notebooks/dashboard.py`
+
+We tested the course on a Mac with an Apple M4 Pro processor and Python 3.12.
 
 ## One more file for Chapter 5
 
