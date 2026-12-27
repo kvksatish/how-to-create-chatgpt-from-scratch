@@ -50,7 +50,12 @@ We learned from these people and papers. Thank you.
 | Eyes that look at other words, and floors | Vaswani and others, *Attention Is All You Need*, 2017 |
 | The machine of 2019 and its learned numbers | Radford and others (OpenAI), *GPT-2*, 2019 |
 | The text cutter | Sennrich and others, *byte pair encoding*, 2016; the `tiktoken` library of OpenAI |
+| Turn by place | Su and others, *RoFormer (RoPE)*, 2021 |
+| Keep normal size | Zhang and Sennrich, *RMSNorm*, 2019 |
+| Think with a gate | Shazeer, *GLU Variants Improve Transformer (SwiGLU)*, 2020 |
+| The meaning table used two times | Press and Wolf, *weight tying*, 2017 |
 | The helper for the corrections | Loshchilov and Hutter, *AdamW*, 2019 |
+| The plan for the step size | Loshchilov and Hutter, *cosine schedule (SGDR)*, 2017 |
 
 ## License
 
