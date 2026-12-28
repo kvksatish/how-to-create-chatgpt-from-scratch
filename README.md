@@ -16,8 +16,23 @@ The course uses simple names: a *piece* (industry name: token), an *eye* (attent
 | 2 · Code the attention | Build the eyes that look at the other words |
 | 3 · Build the GPT model | Put the floors together and let the machine write |
 | 4 · Train the model | Measure the mistake, correct the numbers, watch it learn |
-| 5 · Use a trained model | Load the numbers of GPT-2 and talk to the big machine |
+| 5 · Use a trained model | Load the numbers of GPT-2, talk to the big machine, and teach it your stories |
 | 6 · Train on your own text | Train on your text in a dashboard that explains each number |
+
+## What you get at the end
+
+The full pipeline of a language model, on your own computer: a training from zero, numbers that a large lab trained, and an extra training of those numbers on your text.
+
+We measure each machine on stories that it did not learn from. The number says: the machine is as unsure as a pick from N pieces. Lower is better.
+
+| Machine | As unsure as a pick from |
+|---|---|
+| Random numbers, before the training | 51,666 pieces |
+| Your small machine, after 1 minute of training from zero (Chapter 4) | 44 pieces |
+| GPT-2 with the numbers of OpenAI (Chapter 5) | 21 pieces |
+| GPT-2 after 3 more minutes of training on our stories (Chapter 5) | 10 pieces |
+
+These numbers are from one run on our computer. Your numbers can be a little different.
 
 ## What you need
 
